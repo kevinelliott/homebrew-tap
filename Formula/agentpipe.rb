@@ -1,24 +1,24 @@
 class Agentpipe < Formula
   desc "Orchestrate conversations between multiple AI CLI agents"
   homepage "https://github.com/kevinelliott/agentpipe"
-  version "0.5.5"
+  version "0.6.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.5.5/agentpipe_darwin_arm64.tar.gz"
-      sha256 "4fab0982a6c071a46dd8b8eab1c8ffaf73c5f243467e2ae30e9473ba396b2381"
+      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.6.0/agentpipe_darwin_arm64.tar.gz"
+      sha256 "a4d115b2654dd1389e831d1deba613ad50c47c8b6a7533c4b60ed1d183cf930e"
     else
-      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.5.5/agentpipe_darwin_amd64.tar.gz"
-      sha256 "f4e344991e812c07e2d4a5ae69387db7b813e0dd0701cba202a3587e61c44312"
+      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.6.0/agentpipe_darwin_amd64.tar.gz"
+      sha256 "b1d05c9154fd18dbe64aa67cbe8f66ff3e3c567be7df8c970959ba245f805c16"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.5.5/agentpipe_linux_arm64.tar.gz"
-      sha256 "ce6cfe58f763d37a0bc0cc1cee835830a14227efa3a779248d09df57466116c4"
+      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.6.0/agentpipe_linux_arm64.tar.gz"
+      sha256 "a7975e0e58590d3ebc2d02594b104136f0d65037d0ae671002973f347dea94a8"
     else
-      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.5.5/agentpipe_linux_amd64.tar.gz"
-      sha256 "3fa7088cf41444a0f86d2d158825b411593bc33d7e199fcd1bc588387393ed8e"
+      url "https://github.com/kevinelliott/agentpipe/releases/download/v0.6.0/agentpipe_linux_amd64.tar.gz"
+      sha256 "b5ff3e4bee0695c0ac08fc144a442f65a779110ecbf981f27099027283f7ef44"
     end
   end
 
