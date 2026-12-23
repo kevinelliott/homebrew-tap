@@ -1,28 +1,28 @@
 class Alouette < Formula
   desc "Modern internet suite for the terminal, in the spirit of Minuet"
   homepage "https://github.com/kevinelliott/alouette"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.0/alouette-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a0a77be5ae95aee1204cbc6ee206e625ba6b815b1384d38d1c8a488757669761"
+      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.1/alouette-v1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5ecf2b7b1190dbb55c46dedd311060daf7b918a87f9491638fe1aa257020c62a"
     end
     on_intel do
-      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.0/alouette-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4e12943f83007b9507e63bbe78143172cd7e72909278eaf32261b363349f54c2"
+      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.1/alouette-v1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3fa0cfb7c391e2bc33fe4439300ed2c1b3beb163ccf9590780a81ca4a46b809b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.0/alouette-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fc580c212afc8915b0b0ed07655232f565450d745e8d72e30731d0c74f77e17d"
+      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.1/alouette-v1.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6e8ce8f423610de6b675c267f457595c5ac7ddbc7779d9154ff1981700cf270a"
     end
     on_intel do
-      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.0/alouette-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dddf4c25a25f78be49c1b4feace6338fa461b4dc7633806dfbe6cc057af065b4"
+      url "https://github.com/kevinelliott/alouette/releases/download/v1.0.1/alouette-v1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d6b5aee4d83d4f595df9a667c9dbb517618042a7e1ae78d6838f76eaf8cccc3d"
     end
   end
 
