@@ -18,6 +18,14 @@ Orchestrate conversations between multiple AI CLI agents.
 brew install agentpipe
 ```
 
+### Alouette
+
+Modern internet suite for the terminal, in the spirit of Minuet.
+
+```bash
+brew install kevinelliott/tap/alouette
+```
+
 ## Documentation
 
 For more information about each formula, see the individual project repositories.
